@@ -34,7 +34,7 @@
 ## 二、快速开始
 
 ```powershell
-git clone <本仓库地址> etalien-adwatch
+git clone https://github.com/xiashen180/etalien-adwatch.git
 cd etalien-adwatch
 
 # 1) 虚拟环境 + 依赖
